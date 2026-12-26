@@ -7,6 +7,13 @@ A final-year AIML project that turns lyrics into a simple Carnatic-style song.
 - Four ragas: Mayamalavagowla, Shankarabharanam, Mohanam, Hamsadhwani
 - Shruti and speed control, male and female voice options
 - Simple gamaka, Adi tala beat, audio preview and download
+## Natural Voice mode
+Uses the pretrained ACE-Step 1.5 turbo model (2B, a third-party diffusers
+conversion) to generate vocals and instruments. Each lyric section is generated
+3 times, and Whisper picks the version that best matches the lyrics.
+
+Limitations: it may skip or mispronounce words, the voice can change between
+sections, and it does not strictly follow raga, swara or tala.
 
 ## How it works
 1. Text-to-speech (gTTS) speaks each word.
