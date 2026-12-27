@@ -18,7 +18,12 @@ A final-year AIML project: create a song from Tamil lyrics, then learn to sing s
 - Pitch detection (librosa pYIN) compares your singing with each target swara (within 50 cents, any octave).
 - Songs in Create use the pretrained ACE-Step 1.5 turbo model (a third-party diffusers conversion).
 - The voice guide uses gTTS and the WORLD vocoder. The interface is built with Gradio.
-
+## Project files
+| File | What it contains |
+|---|---|
+| `ragaverse_learn.ipynb` | **Final app** (Create and Learn). Run this one. |
+| `ragaverse(2).ipynb` | First phase: raga song generation, instruments, Markov vs LSTM accuracy test, ACE-Step trials |
+| `ragaverse_learn.ipynb` | Second phase: practice screen and pitch scoring |
 ## Run it
 1. Open `ragaverse_learn.ipynb` in Google Colab.
 2. Select a T4 GPU (needed for Create; Learn works without it).
