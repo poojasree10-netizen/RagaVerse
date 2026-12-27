@@ -36,11 +36,14 @@ A final-year AIML project: create a song from Tamil lyrics, then learn to sing s
 | Next-swara accuracy, Markov baseline | 47.0% |
 | Synthetic recording, all swaras correct | 100% |
 | Synthetic recording, two swaras deliberately wrong | 75%, both detected |
+-Automated tests with computer-generated audio: 100% for correct female and
+-male pitches, 83% with one of six notes wrong (as expected), 100% with light
+-noise, and 100% with a 1.5-second pause in the middle. Real singers have not been tested.
 
 The LSTM showed no clear advantage over the baseline.
 
 ## Limitations
-- Scoring assumes each swara is sung in equal time, and has not yet been validated with real singers.
+- - Scoring splits the recording into equal parts, so uneven timing may affect results. Not yet validated with real singers.
 - Generated songs do not strictly follow raga or tala, and may skip or mispronounce words.
 - The voice guide sounds robotic.
 - Progress is not saved after the session.
