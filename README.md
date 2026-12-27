@@ -20,7 +20,7 @@ A final-year AIML project: create a song from Tamil lyrics, then learn to sing s
 - The voice guide uses gTTS and the WORLD vocoder. The interface is built with Gradio.
 
 ## Run it
-1. Open `ragaverse_app.ipynb` in Google Colab.
+1. Open `ragaverse_learn.ipynb` in Google Colab.
 2. Select a T4 GPU (needed for Create; Learn works without it).
 3. Run the cell and open the `gradio.live` link.
 
